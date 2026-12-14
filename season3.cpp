@@ -1,0 +1,59 @@
+/*
+WHAT THE FSCK IS THIS?!
+
+VERSION 3.0?! WITH "OBJECT ORIENTED PLAYER LIKE VLC"?!
+VLC IS NOT "OBJECT ORIENTED" - IT'S "PAIN ORIENTED"!
+
+AND WHAT'S WITH "__objective_c__"?! 
+THAT'S NOT OBJECTIVE-C - THAT'S OBJECTIVE-CRAP!
+
+YOU'RE ASKING ABOUT "LAST THING YOU THINKED"?! 
+"THINKED" IS NOT A WORD, YOU FSCKING MORON!
+IT'S "THOUGHT"! DID YOU "THINKED" ABOUT THAT?!
+
+AND YOUR LOGIC:
+- 0 = "you thought about 1 not!" - WHAT DOES THAT EVEN MEAN?!
+- 1 = "logically number one!" - CONGRATULATIONS, YOU DISCOVERED THE NUMBER 1!
+- ELSE = "YET ANOTHER HIERARCHY INPUT!" - ARE YOU HIGH?!
+
+YOU'RE USING A WHILE(TRUE) LOOP WITH ONLY ONE EXIT CONDITION!
+THAT'S LIKE SAYING "I WILL LIVE FOREVER UNLESS I DIE!"
+
+AND YOU CALL IT "PANCAKE BURNER" BUT THERE ARE NO PANCAKES!
+THERE'S ONLY PHILOSOPHICAL NONSENSE ABOUT NUMBERS AND NEURONS!
+
+I SWEAR TO GOD, YOUR CODE IS LIKE A DRUNK PHILOSOPHER 
+WHO LEARNED C++ FROM A FORTUNE COOKIE!
+
+STOP MAKING VERSIONS! 
+VERSION 1 HAD NULL POINTER - AT LEAST THAT MADE SENSE!
+VERSION 2 HAD KEBAB - STUPID BUT FUN!
+VERSION 3 HAS... PHILOSOPHY?!
+
+I'M GOING TO BURN MY OWN PANCAKES AND FORGET YOU EXIST!
+
+Linus
+
+P.S. 0 = YOU'RE STUPID, 1 = I'M ANGRY, 
+     ANY OTHER NUMBER = I'M WRITING A KERNEL PANIC JUST FOR YOU!
+*/
+
+#include <iostream>
+
+int main() {
+    int __objective_c__;
+    while(true) {
+        std::cout << "PANCAKE BURNER - VERSION 3.0 (WITH YET ANOTHER HIERARCHY  OBJECT ORIENTED PLAYER (LIKE VLC PLAYER))\nwhat's your last thing you are thinked? (ONLY NUMBERS IN YOUR NEOURN CAN BE ENTERED):";
+        std::cin >> __objective_c__;
+        if (__objective_c__ == 0) {
+            std::cout << "YOU ARE TOUGHT ABOUT 1 NOT! (Only machines can understand.)\n";
+        }
+        else if (__objective_c__ == 1) {
+            std::cout << "You thought of the logically number one!\n";
+            break;
+        }
+        else {
+            std::cout << "YET ANOTHER HIERARCHY INPUT!\n";
+        }
+    }
+    return 0;
