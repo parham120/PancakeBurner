@@ -46,7 +46,7 @@ int main() {
         std::cout << "PANCAKE BURNER - VERSION 3.0 (WITH YET ANOTHER HIERARCHY  OBJECT ORIENTED PLAYER (LIKE VLC PLAYER))\nwhat's your last thing you are thinked? (ONLY NUMBERS IN YOUR NEOURN CAN BE ENTERED):";
         std::cin >> __objective_c__;
         if (__objective_c__ == 0) {
-            std::cout << "YOU ARE TOUGHT ABOUT 1 NOT! (Only machines can understand.)\n";
+            std::cout << "YOU ARE THINKED ABOUT 1 NOT! (Only machines can understand.)\n";
         }
         else if (__objective_c__ == 1) {
             std::cout << "You thought of the logically number one!\n";
