@@ -10,8 +10,8 @@
 #include <chrono>
 int main(void) {
     std::cout << "WELCOME TO PANCAKE BURNER SEASON 4 (1 YEAR LATER)\nBURNING KOUFTEHHHH WITH CHINESE CHESSE AND AMERICAN SODA...\n";
-    for(int IAMSETVEJOBLESS = 0; IAMSETVEJOBLESS<=100; IAMSETVEJOBLESS++) {
-        std::cout << IAMSETVEJOBLESS << "%\n";
+    for(int IAMSTEVEJOBLESS = 0; IAMSTEVEJOBLESS<=100; IAMSTEVEJOBLESS++) {
+        std::cout << IAMSTEVEJOBLESS << "%\n";
         std::this_thread::sleep_for(std::chrono::milliseconds(10));
     }
     std::cout << "[DR. MARSTON]: I'M ALIVE! ARTHUR! WHERE ARE YOU? OHHHH! ARTHUR IS DEAD, I'LL KILL YOU, MICAH BELL!\n";
