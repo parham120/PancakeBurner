@@ -2,7 +2,7 @@
 
 Official Documentation of the PancakeBurner Project (The Real Final Final Version — Use This One)
 
-https://img.shields.io/badge/License-GPLv3-blue.svg
+![License](https://img.shields.io/badge/License-GPLv3-blue.svg)
 
 ---
 
