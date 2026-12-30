@@ -2,8 +2,7 @@ PancakeBurner™
 
 مستندات رسمی پروژه‌ی پنکیک‌سوز (نسخه‌ی نهاییِ واقعیِ آخرِ واقعی — از این استفاده کنید)
 
-https://img.shields.io/badge/License-GPLv3-blue.svg
-
+![License](https://img.shields.io/badge/License-GPLv3-blue.svg)
 ---
 
 ۱. مقدمه
